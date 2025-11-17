@@ -1,0 +1,829 @@
+[Event "Unhxman vs Stockfish Benchmark"]
+[Site "Local"]
+[Date "2025.11.17"]
+[Round "1"]
+[White "Unhxman"]
+[Black "Stockfish"]
+[Result "*"]
+[StockfishSkill "10"]
+
+*
+
+
+
+[Event "Unhxman vs Stockfish Benchmark"]
+[Site "Local"]
+[Date "2025.11.17"]
+[Round "2"]
+[White "Stockfish"]
+[Black "Unhxman"]
+[Result "*"]
+[StockfishSkill "10"]
+
+1. e4 *
+
+
+
+[Event "Unhxman vs Stockfish Benchmark"]
+[Site "Local"]
+[Date "2025.11.17"]
+[Round "3"]
+[White "Unhxman"]
+[Black "Stockfish"]
+[Result "*"]
+[StockfishSkill "10"]
+
+*
+
+
+
+[Event "Unhxman vs Stockfish Benchmark"]
+[Site "Local"]
+[Date "2025.11.17"]
+[Round "1"]
+[White "Unhxman"]
+[Black "Stockfish"]
+[Result "*"]
+[StockfishSkill "10"]
+
+*
+
+
+
+[Event "Unhxman vs Stockfish Benchmark"]
+[Site "Local"]
+[Date "2025.11.17"]
+[Round "1"]
+[White "Unhxman"]
+[Black "Stockfish"]
+[Result "*"]
+[StockfishSkill "10"]
+
+1. Nf3 d5 2. Ng5 e5 3. Nxh7 Bd6 4. Nc3 d4 5. Nd5 Rxh7 *
+
+
+
+[Event "Unhxman vs Stockfish Benchmark"]
+[Site "Local"]
+[Date "2025.11.17"]
+[Round "1"]
+[White "Unhxman"]
+[Black "Stockfish"]
+[Result "*"]
+[StockfishSkill "10"]
+
+1. Nf3 d5 2. Ng5 e5 3. Nxh7 Bd6 4. Nc3 d4 5. Nd5 Rxh7 6. Nb6 cxb6 7. Rg1 Be6 8. Rh1 Nc6 9. Rg1 g5 10. Rh1 e4 *
+
+
+
+[Event "Unhxman vs Stockfish Benchmark"]
+[Site "Local"]
+[Date "2025.11.17"]
+[Round "1"]
+[White "Unhxman"]
+[Black "Stockfish"]
+[Result "*"]
+[StockfishSkill "10"]
+
+1. Nf3 d5 2. Ng5 e5 3. Nxh7 Bd6 4. Nc3 d4 5. Nd5 Rxh7 6. Nb6 cxb6 7. Rg1 Be6 8. Rh1 Nc6 9. Rg1 g5 10. Rh1 e4 11. Rg1 Rc8 12. Rh1 Ke7 13. Rg1 b5 14. Rh1 Qc7 15. Rg1 Re8 *
+
+
+
+[Event "Unhxman vs Stockfish Benchmark"]
+[Site "Local"]
+[Date "2025.11.17"]
+[Round "1"]
+[White "Unhxman"]
+[Black "Stockfish"]
+[Result "*"]
+[StockfishSkill "10"]
+
+1. Nf3 d5 2. Ng5 e5 3. Nxh7 Bd6 4. Nc3 d4 5. Nd5 Rxh7 6. Nb6 cxb6 7. Rg1 Be6 8. Rh1 Nc6 9. Rg1 g5 10. Rh1 e4 11. Rg1 Rc8 12. Rh1 Ke7 13. Rg1 b5 14. Rh1 Qc7 15. Rg1 Re8 16. Rh1 Nf6 17. Rg1 Reh8 18. Rh1 a6 19. Rg1 Rxh2 20. Rh1 Rxh1 *
+
+
+
+[Event "Unhxman vs Stockfish Benchmark"]
+[Site "Local"]
+[Date "2025.11.17"]
+[Round "1"]
+[White "Unhxman"]
+[Black "Stockfish"]
+[Result "0-1"]
+[StockfishSkill "10"]
+
+1. Nf3 d5 2. Ng5 e5 3. Nxh7 Bd6 4. Nc3 d4 5. Nd5 Rxh7 6. Nb6 cxb6 7. Rg1 Be6 8. Rh1 Nc6 9. Rg1 g5 10. Rh1 e4 11. Rg1 Rc8 12. Rh1 Ke7 13. Rg1 b5 14. Rh1 Qc7 15. Rg1 Re8 16. Rh1 Nf6 17. Rg1 Reh8 18. Rh1 a6 19. Rg1 Rxh2 20. Rh1 Rxh1 21. Rb1 Rxf1+ 22. Kxf1 Rh1# 0-1
+
+
+
+[Event "Unhxman vs Stockfish Benchmark"]
+[Site "Local"]
+[Date "2025.11.17"]
+[Round "1"]
+[White "Unhxman"]
+[Black "Stockfish"]
+[Result "*"]
+[StockfishSkill "10"]
+
+1. Nf3 d5 2. Ng5 e5 3. Nxh7 Be7 4. Rg1 Rxh7 5. Rh1 Nc6 *
+
+
+
+[Event "Unhxman vs Stockfish Benchmark"]
+[Site "Local"]
+[Date "2025.11.17"]
+[Round "1"]
+[White "Unhxman"]
+[Black "Stockfish"]
+[Result "*"]
+[StockfishSkill "10"]
+
+1. Nf3 d5 2. Ng5 e5 3. Nxh7 Be7 4. Rg1 Rxh7 5. Rh1 Nc6 6. Rg1 Rxh2 7. Rh1 Rxh1 8. Nc3 Rh4 9. Nxd5 Qxd5 10. Rb1 Qxa2 *
+
+
+
+[Event "Unhxman vs Stockfish Benchmark"]
+[Site "Local"]
+[Date "2025.11.17"]
+[Round "1"]
+[White "Unhxman"]
+[Black "Stockfish"]
+[Result "*"]
+[StockfishSkill "10"]
+
+1. Nf3 d5 2. Ng5 e5 3. Nxh7 Be7 4. Rg1 Rxh7 5. Rh1 Nc6 6. Rg1 Rxh2 7. Rh1 Rxh1 8. Nc3 Rh4 9. Nxd5 Qxd5 10. Rb1 Qxa2 11. Ra1 Qxa1 12. g3 Rh1 13. g4 Rh8 14. Bh3 Rxh3 15. Kf1 Rh1+ *
+
+
+
+[Event "Unhxman vs Stockfish Benchmark"]
+[Site "Local"]
+[Date "2025.11.17"]
+[Round "1"]
+[White "Unhxman"]
+[Black "Stockfish"]
+[Result "*"]
+[StockfishSkill "10"]
+
+1. Nf3 d5 2. Ng5 e5 3. Nxh7 Be7 4. Rg1 Rxh7 5. Rh1 Nc6 6. Rg1 Rxh2 7. Rh1 Rxh1 8. Nc3 Rh4 9. Nxd5 Qxd5 10. Rb1 Qxa2 11. Ra1 Qxa1 12. g3 Rh1 13. g4 Rh8 14. Bh3 Rxh3 15. Kf1 Rh1+ 16. Kg2 Rxd1 17. Kh3 Qxc1 18. Kg3 Rh1 19. Kf3 Bxg4+ 20. Kxg4 Nd4 *
+
+
+
+[Event "Unhxman vs Stockfish Benchmark"]
+[Site "Local"]
+[Date "2025.11.17"]
+[Round "1"]
+[White "Unhxman"]
+[Black "Stockfish"]
+[Result "0-1"]
+[StockfishSkill "10"]
+
+1. Nf3 d5 2. Ng5 e5 3. Nxh7 Be7 4. Rg1 Rxh7 5. Rh1 Nc6 6. Rg1 Rxh2 7. Rh1 Rxh1 8. Nc3 Rh4 9. Nxd5 Qxd5 10. Rb1 Qxa2 11. Ra1 Qxa1 12. g3 Rh1 13. g4 Rh8 14. Bh3 Rxh3 15. Kf1 Rh1+ 16. Kg2 Rxd1 17. Kh3 Qxc1 18. Kg3 Rh1 19. Kf3 Bxg4+ 20. Kxg4 Nd4 21. Kg3 Bh4+ 22. Kg4 Qxc2 23. Kh5 Qg6# 0-1
+
+
+
+[Event "Unhxman vs Stockfish Benchmark"]
+[Site "Local"]
+[Date "2025.11.17"]
+[Round "1"]
+[White "Unhxman"]
+[Black "Stockfish"]
+[Result "*"]
+[StockfishSkill "10"]
+
+1. Nf3 d5 2. Ng5 e5 3. Nh3 Nf6 4. d3 h6 5. Qd2 Nc6 *
+
+
+
+[Event "Unhxman vs Stockfish Benchmark"]
+[Site "Local"]
+[Date "2025.11.17"]
+[Round "1"]
+[White "Unhxman"]
+[Black "Stockfish"]
+[Result "*"]
+[StockfishSkill "10"]
+
+1. Nf3 d5 2. Ng5 e5 3. Nh3 Nf6 4. d3 h6 5. Qd2 Nc6 6. Ng1 Bc5 7. Qd1 a5 8. Nf3 O-O 9. Qd2 e4 10. dxe4 Nxe4 *
+
+
+
+[Event "Unhxman vs Stockfish Benchmark"]
+[Site "Local"]
+[Date "2025.11.17"]
+[Round "1"]
+[White "Unhxman"]
+[Black "Stockfish"]
+[Result "*"]
+[StockfishSkill "10"]
+
+1. Nf3 d5 2. Ng5 e5 3. Nh3 Nf6 4. d3 h6 5. Qd2 Nc6 6. Ng1 Bc5 7. Qd1 a5 8. Nf3 O-O 9. Qd2 e4 10. dxe4 Nxe4 11. Ng5 Bxf2+ 12. Kd1 Nxd2 13. Nh3 Bxh3 14. Bxd2 Bf5 15. Kc1 Kh8 *
+
+
+
+[Event "Unhxman vs Stockfish Benchmark"]
+[Site "Local"]
+[Date "2025.11.17"]
+[Round "1"]
+[White "Unhxman"]
+[Black "Stockfish"]
+[Result "*"]
+[StockfishSkill "10"]
+
+1. Nf3 d5 2. Ng5 e5 3. Nh3 Nf6 4. d3 h6 5. Qd2 Nc6 6. Ng1 Bc5 7. Qd1 a5 8. Nf3 O-O 9. Qd2 e4 10. dxe4 Nxe4 11. Ng5 Bxf2+ 12. Kd1 Nxd2 13. Nh3 Bxh3 14. Bxd2 Bf5 15. Kc1 Kh8 16. Nc3 d4 17. Nb5 Be3 18. Kd1 Nb4 19. Bc1 Bxc1 20. Na7 Bxb2 *
+
+
+
+[Event "Unhxman vs Stockfish Benchmark"]
+[Site "Local"]
+[Date "2025.11.17"]
+[Round "1"]
+[White "Unhxman"]
+[Black "Stockfish"]
+[Result "*"]
+[StockfishSkill "10"]
+
+1. Nf3 d5 2. Ng5 e5 3. Nh3 Nf6 4. d3 h6 5. Qd2 Nc6 6. Ng1 Bc5 7. Qd1 a5 8. Nf3 O-O 9. Qd2 e4 10. dxe4 Nxe4 11. Ng5 Bxf2+ 12. Kd1 Nxd2 13. Nh3 Bxh3 14. Bxd2 Bf5 15. Kc1 Kh8 16. Nc3 d4 17. Nb5 Be3 18. Kd1 Nb4 19. Bc1 Bxc1 20. Na7 Bxb2 21. g3 Bxa1 22. e3 dxe3+ 23. Bd3 Bg4+ 24. Ke1 Qd5 25. Nb5 Nxd3+ *
+
+
+
+[Event "Unhxman vs Stockfish Benchmark"]
+[Site "Local"]
+[Date "2025.11.17"]
+[Round "1"]
+[White "Unhxman"]
+[Black "Stockfish"]
+[Result "0-1"]
+[StockfishSkill "10"]
+
+1. Nf3 d5 2. Ng5 e5 3. Nh3 Nf6 4. d3 h6 5. Qd2 Nc6 6. Ng1 Bc5 7. Qd1 a5 8. Nf3 O-O 9. Qd2 e4 10. dxe4 Nxe4 11. Ng5 Bxf2+ 12. Kd1 Nxd2 13. Nh3 Bxh3 14. Bxd2 Bf5 15. Kc1 Kh8 16. Nc3 d4 17. Nb5 Be3 18. Kd1 Nb4 19. Bc1 Bxc1 20. Na7 Bxb2 21. g3 Bxa1 22. e3 dxe3+ 23. Bd3 Bg4+ 24. Ke1 Qd5 25. Nb5 Nxd3+ 26. cxd3 Qf3 27. Na7 Qf2# 0-1
+
+
+
+[Event "Unhxman vs Stockfish Benchmark"]
+[Site "Local"]
+[Date "2025.11.17"]
+[Round "1"]
+[White "Unhxman"]
+[Black "Stockfish"]
+[Result "*"]
+[StockfishSkill "10"]
+
+1. Nf3 d5 2. Ng5 e5 3. Nh3 Nc6 4. d4 Nxd4 5. Qd3 Bf5 *
+
+
+
+[Event "Unhxman vs Stockfish Benchmark"]
+[Site "Local"]
+[Date "2025.11.17"]
+[Round "1"]
+[White "Unhxman"]
+[Black "Stockfish"]
+[Result "*"]
+[StockfishSkill "10"]
+
+1. Nf3 d5 2. Ng5 e5 3. Nh3 Nc6 4. d4 Nxd4 5. Qd3 Bf5 6. Nf4 Nxc2+ 7. Kd2 Bxd3 8. Kc3 Bb4+ 9. Kxd3 Ne1+ 10. Ke3 d4+ *
+
+
+
+[Event "Unhxman vs Stockfish Benchmark"]
+[Site "Local"]
+[Date "2025.11.17"]
+[Round "1"]
+[White "Unhxman"]
+[Black "Stockfish"]
+[Result "*"]
+[StockfishSkill "10"]
+
+1. Nf3 d5 2. Ng5 e5 3. Nh3 Nc6 4. d4 Nxd4 5. Qd3 Bf5 6. Nf4 Nxc2+ 7. Kd2 Bxd3 8. Kc3 Bb4+ 9. Kxd3 Ne1+ 10. Ke3 d4+ 11. Ke4 Nf6+ 12. Kf5 Qc8+ 13. Kxe5 Qd8 14. Nd5 Qd6+ 15. Kxd4 c5+ *
+
+
+
+[Event "Unhxman vs Stockfish Benchmark"]
+[Site "Local"]
+[Date "2025.11.17"]
+[Round "1"]
+[White "Unhxman"]
+[Black "Stockfish"]
+[Result "0-1"]
+[StockfishSkill "10"]
+
+1. Nf3 d5 2. Ng5 e5 3. Nh3 Nc6 4. d4 Nxd4 5. Qd3 Bf5 6. Nf4 Nxc2+ 7. Kd2 Bxd3 8. Kc3 Bb4+ 9. Kxd3 Ne1+ 10. Ke3 d4+ 11. Ke4 Nf6+ 12. Kf5 Qc8+ 13. Kxe5 Qd8 14. Nd5 Qd6+ 15. Kxd4 c5+ 16. Kc4 Qxd5+ 17. Kb5 Qd7+ 18. Kc4 Qe6+ 19. Kb5 Qa6# 0-1
+
+
+
+[Event "Unhxman vs Stockfish Benchmark"]
+[Site "Local"]
+[Date "2025.11.17"]
+[Round "1"]
+[White "Unhxman"]
+[Black "Stockfish"]
+[Result "*"]
+[StockfishSkill "10"]
+
+1. e4 e5 2. Nf3 Nf6 3. d4 Nxe4 4. Bb5 Be7 5. Nfd2 Nxd2 *
+
+
+
+[Event "Unhxman vs Stockfish Benchmark"]
+[Site "Local"]
+[Date "2025.11.17"]
+[Round "1"]
+[White "Unhxman"]
+[Black "Stockfish"]
+[Result "*"]
+[StockfishSkill "10"]
+
+1. e4 e5 2. Nf3 Nf6 3. d4 Nxe4 4. Bb5 Be7 5. Nfd2 Nxd2 6. Be2 Ne4 7. dxe5 d6 8. Qd4 d5 9. Qc3 Nxc3 10. Bd3 Nxb1 *
+
+
+
+[Event "Unhxman vs Stockfish Benchmark"]
+[Site "Local"]
+[Date "2025.11.17"]
+[Round "1"]
+[White "Unhxman"]
+[Black "Stockfish"]
+[Result "*"]
+[StockfishSkill "10"]
+
+1. e4 e5 2. Nf3 Nf6 3. d4 Nxe4 4. Bb5 Be7 5. Nfd2 Nxd2 6. Be2 Ne4 7. dxe5 d6 8. Qd4 d5 9. Qc3 Nxc3 10. Bd3 Nxb1 11. c4 Nc6 12. O-O a5 13. Be2 O-O 14. Bh5 Bf5 15. Bg4 Be4 *
+
+
+
+[Event "Unhxman vs Stockfish Benchmark"]
+[Site "Local"]
+[Date "2025.11.17"]
+[Round "1"]
+[White "Unhxman"]
+[Black "Stockfish"]
+[Result "0-1"]
+[StockfishSkill "10"]
+
+1. e4 e5 2. Nf3 Nf6 3. d4 Nxe4 4. Bb5 Be7 5. Nfd2 Nxd2 6. Be2 Ne4 7. dxe5 d6 8. Qd4 d5 9. Qc3 Nxc3 10. Bd3 Nxb1 11. c4 Nc6 12. O-O a5 13. Be2 O-O 14. Bh5 Bf5 15. Bg4 Be4 16. Bc8 Rxc8 17. Re1 dxc4 18. Rd1 Qxd1# 0-1
+
+
+
+[Event "Unhxman vs Stockfish Benchmark"]
+[Site "Local"]
+[Date "2025.11.17"]
+[Round "1"]
+[White "Unhxman"]
+[Black "Stockfish"]
+[Result "*"]
+[StockfishSkill "10"]
+
+1. e4 e5 2. c3 d5 3. d4 dxe4 4. Be2 exd4 5. Be3 dxe3 *
+
+
+
+[Event "Unhxman vs Stockfish Benchmark"]
+[Site "Local"]
+[Date "2025.11.17"]
+[Round "1"]
+[White "Unhxman"]
+[Black "Stockfish"]
+[Result "*"]
+[StockfishSkill "10"]
+
+1. e4 e5 2. c3 d5 3. d4 dxe4 4. Be2 exd4 5. Be3 dxe3 *
+
+
+
+[Event "Unhxman vs Stockfish Benchmark"]
+[Site "Local"]
+[Date "2025.11.17"]
+[Round "1"]
+[White "Unhxman"]
+[Black "Stockfish"]
+[Result "*"]
+[StockfishSkill "10"]
+
+1. e4 e6 2. Nf3 d5 3. Nc3 d4 *
+
+
+
+[Event "Unhxman vs Stockfish Benchmark"]
+[Site "Local"]
+[Date "2025.11.17"]
+[Round "1"]
+[White "Unhxman"]
+[Black "Stockfish"]
+[Result "*"]
+[StockfishSkill "10"]
+
+1. e4 e6 2. c3 d5 *
+
+
+
+[Event "Unhxman vs Stockfish Benchmark"]
+[Site "Local"]
+[Date "2025.11.17"]
+[Round "1"]
+[White "Unhxman"]
+[Black "Stockfish"]
+[Result "*"]
+[StockfishSkill "10"]
+
+1. e4 e5 2. Nf3 Nf6 3. Bb5 Nxe4 4. Nd4 exd4 5. Qe2 Qh4 *
+
+
+
+[Event "Unhxman vs Stockfish Benchmark"]
+[Site "Local"]
+[Date "2025.11.17"]
+[Round "1"]
+[White "Unhxman"]
+[Black "Stockfish"]
+[Result "0-1"]
+[StockfishSkill "10"]
+
+1. e4 e5 2. Nf3 Nf6 3. Bb5 Nxe4 4. Nd4 exd4 5. Qe2 Qh4 6. O-O Kd8 7. a4 d3 8. g4 Bd6 9. Qe1 Qxh2# 0-1
+
+
+
+[Event "Unhxman vs Stockfish Benchmark"]
+[Site "Local"]
+[Date "2025.11.17"]
+[Round "1"]
+[White "Unhxman"]
+[Black "Stockfish"]
+[Result "*"]
+[StockfishSkill "10"]
+
+1. e4 e5 2. Nf3 d5 3. exd5 Bd6 4. Bc4 e4 5. h3 exf3 *
+
+
+
+[Event "Unhxman vs Stockfish Benchmark"]
+[Site "Local"]
+[Date "2025.11.17"]
+[Round "1"]
+[White "Unhxman"]
+[Black "Stockfish"]
+[Result "*"]
+[StockfishSkill "10"]
+
+1. e4 e5 2. Nf3 d5 3. exd5 Bd6 4. Bc4 e4 5. h3 exf3 6. gxf3 Ne7 7. Nc3 O-O 8. O-O Qd7 9. Nb5 Nxd5 10. Na3 Qxh3 *
+
+
+
+[Event "Unhxman vs Stockfish Benchmark"]
+[Site "Local"]
+[Date "2025.11.17"]
+[Round "1"]
+[White "Unhxman"]
+[Black "Stockfish"]
+[Result "0-1"]
+[StockfishSkill "10"]
+
+1. e4 e5 2. Nf3 d5 3. exd5 Bd6 4. Bc4 e4 5. h3 exf3 6. gxf3 Ne7 7. Nc3 O-O 8. O-O Qd7 9. Nb5 Nxd5 10. Na3 Qxh3 11. Bxd5 Qh2# 0-1
+
+
+
+[Event "Unhxman vs Stockfish Benchmark"]
+[Site "Local"]
+[Date "2025.11.17"]
+[Round "1"]
+[White "Unhxman"]
+[Black "Stockfish"]
+[Result "*"]
+[StockfishSkill "1"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Na3 Nf6 5. h4 Nc6 *
+
+
+
+[Event "Unhxman vs Stockfish Benchmark"]
+[Site "Local"]
+[Date "2025.11.17"]
+[Round "1"]
+[White "Unhxman"]
+[Black "Stockfish"]
+[Result "*"]
+[StockfishSkill "1"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Na3 Nf6 5. h4 Nc6 6. Bg5 a6 7. g4 Qa5+ 8. b4 Nxb4 9. Ke2 Nc6 10. Be3 e5 *
+
+
+
+[Event "Unhxman vs Stockfish Benchmark"]
+[Site "Local"]
+[Date "2025.11.17"]
+[Round "1"]
+[White "Unhxman"]
+[Black "Stockfish"]
+[Result "*"]
+[StockfishSkill "1"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Na3 Nf6 5. h4 Nc6 6. Bg5 a6 7. g4 Qa5+ 8. b4 Nxb4 9. Ke2 Nc6 10. Be3 e5 11. Nh2 dxe3 12. Nc4 Qd8 13. fxe3 Be6 14. Nb2 Nxe4 15. Qe1 Nc5 *
+
+
+
+[Event "Unhxman vs Stockfish Benchmark"]
+[Site "Local"]
+[Date "2025.11.17"]
+[Round "1"]
+[White "Unhxman"]
+[Black "Stockfish"]
+[Result "0-1"]
+[StockfishSkill "1"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Na3 Nf6 5. h4 Nc6 6. Bg5 a6 7. g4 Qa5+ 8. b4 Nxb4 9. Ke2 Nc6 10. Be3 e5 11. Nh2 dxe3 12. Nc4 Qd8 13. fxe3 Be6 14. Nb2 Nxe4 15. Qe1 Nc5 16. Nf3 e4 17. Qg3 exf3+ 18. Kxf3 Bd5+ 19. Kf4 Qf6# 0-1
+
+
+
+[Event "Unhxman vs Stockfish Benchmark"]
+[Site "Local"]
+[Date "2025.11.17"]
+[Round "1"]
+[White "Unhxman"]
+[Black "Stockfish"]
+[Result "*"]
+[StockfishSkill "1"]
+
+1. e4 e6 2. Nc3 d5 3. exd5 Nf6 4. Nf3 Bd6 5. Ne5 Bxe5 *
+
+
+
+[Event "Unhxman vs Stockfish Benchmark"]
+[Site "Local"]
+[Date "2025.11.17"]
+[Round "1"]
+[White "Unhxman"]
+[Black "Stockfish"]
+[Result "*"]
+[StockfishSkill "1"]
+
+1. e4 e6 2. Nc3 d5 3. exd5 Nf6 4. Nf3 Bd6 5. Ne5 Bxe5 6. d4 Bd6 7. Bc4 a6 8. Qe2 O-O 9. Qe5 Re8 10. dxe6 Bxe6 *
+
+
+
+[Event "Unhxman vs Stockfish Benchmark"]
+[Site "Local"]
+[Date "2025.11.17"]
+[Round "1"]
+[White "Unhxman"]
+[Black "Stockfish"]
+[Result "*"]
+[StockfishSkill "1"]
+
+1. e4 e6 2. Nc3 d5 3. exd5 Nf6 4. Nf3 Bd6 5. Ne5 Bxe5 6. d4 Bd6 7. Bc4 a6 8. Qe2 O-O 9. Qe5 Re8 10. dxe6 Bxe6 11. Bxe6 Bxe5 12. dxe5 Nfd7 13. O-O fxe6 14. Ne4 Qe7 15. Ng5 Rf8 *
+
+
+
+[Event "Unhxman vs Stockfish Benchmark"]
+[Site "Local"]
+[Date "2025.11.17"]
+[Round "1"]
+[White "Unhxman"]
+[Black "Stockfish"]
+[Result "*"]
+[StockfishSkill "1"]
+
+1. e4 e6 2. Nc3 d5 3. exd5 Nf6 4. Nf3 Bd6 5. Ne5 Bxe5 6. d4 Bd6 7. Bc4 a6 8. Qe2 O-O 9. Qe5 Re8 10. dxe6 Bxe6 11. Bxe6 Bxe5 12. dxe5 Nfd7 13. O-O fxe6 14. Ne4 Qe7 15. Ng5 Rf8 16. b3 Nxe5 17. Bb2 h6 18. Bxe5 Rd8 19. Nxe6 Qxe6 20. Bf4 Qg6 *
+
+
+
+[Event "Unhxman vs Stockfish Benchmark"]
+[Site "Local"]
+[Date "2025.11.17"]
+[Round "1"]
+[White "Unhxman"]
+[Black "Stockfish"]
+[Result "*"]
+[StockfishSkill "1"]
+
+1. e4 e6 2. Nc3 d5 3. exd5 Nf6 4. Nf3 Bd6 5. Ne5 Bxe5 6. d4 Bd6 7. Bc4 a6 8. Qe2 O-O 9. Qe5 Re8 10. dxe6 Bxe6 11. Bxe6 Bxe5 12. dxe5 Nfd7 13. O-O fxe6 14. Ne4 Qe7 15. Ng5 Rf8 16. b3 Nxe5 17. Bb2 h6 18. Bxe5 Rd8 19. Nxe6 Qxe6 20. Bf4 Qg6 21. Be5 Qf7 22. Bf4 Nc6 23. c3 Kh8 24. h3 b6 25. b4 Qxf4 *
+
+
+
+[Event "Unhxman vs Stockfish Benchmark"]
+[Site "Local"]
+[Date "2025.11.17"]
+[Round "1"]
+[White "Unhxman"]
+[Black "Stockfish"]
+[Result "*"]
+[StockfishSkill "1"]
+
+1. e4 e6 2. Nc3 d5 3. exd5 Nf6 4. Nf3 Bd6 5. Ne5 Bxe5 6. d4 Bd6 7. Bc4 a6 8. Qe2 O-O 9. Qe5 Re8 10. dxe6 Bxe6 11. Bxe6 Bxe5 12. dxe5 Nfd7 13. O-O fxe6 14. Ne4 Qe7 15. Ng5 Rf8 16. b3 Nxe5 17. Bb2 h6 18. Bxe5 Rd8 19. Nxe6 Qxe6 20. Bf4 Qg6 21. Be5 Qf7 22. Bf4 Nc6 23. c3 Kh8 24. h3 b6 25. b4 Qxf4 26. Kh1 Qf8 27. Kh2 Ne7 28. Kg3 a5 29. bxa5 Nf5+ 30. Kg4 Nh4 *
+
+
+
+[Event "Unhxman vs Stockfish Benchmark"]
+[Site "Local"]
+[Date "2025.11.17"]
+[Round "1"]
+[White "Unhxman"]
+[Black "Stockfish"]
+[Result "0-1"]
+[StockfishSkill "1"]
+
+1. e4 e6 2. Nc3 d5 3. exd5 Nf6 4. Nf3 Bd6 5. Ne5 Bxe5 6. d4 Bd6 7. Bc4 a6 8. Qe2 O-O 9. Qe5 Re8 10. dxe6 Bxe6 11. Bxe6 Bxe5 12. dxe5 Nfd7 13. O-O fxe6 14. Ne4 Qe7 15. Ng5 Rf8 16. b3 Nxe5 17. Bb2 h6 18. Bxe5 Rd8 19. Nxe6 Qxe6 20. Bf4 Qg6 21. Be5 Qf7 22. Bf4 Nc6 23. c3 Kh8 24. h3 b6 25. b4 Qxf4 26. Kh1 Qf8 27. Kh2 Ne7 28. Kg3 a5 29. bxa5 Nf5+ 30. Kg4 Nh4 31. Kxh4 Qf4+ 32. g4 Rxa5 33. Rh1 Qxf2# 0-1
+
+
+
+[Event "Unhxman vs Stockfish Benchmark"]
+[Site "Local"]
+[Date "2025.11.17"]
+[Round "1"]
+[White "Unhxman"]
+[Black "Stockfish"]
+[Result "*"]
+[StockfishSkill "1"]
+
+1. e4 e6 2. c3 Nf6 3. Nf3 Nc6 4. d4 Nxe4 5. Ng5 d5 *
+
+
+
+[Event "Unhxman vs Stockfish Benchmark"]
+[Site "Local"]
+[Date "2025.11.17"]
+[Round "1"]
+[White "Unhxman"]
+[Black "Stockfish"]
+[Result "*"]
+[StockfishSkill "1"]
+
+1. e4 e6 2. c3 Nf6 3. Nf3 Nc6 4. d4 Nxe4 5. Ng5 d5 6. a4 Nxg5 7. Bc4 Nf3+ 8. Ke2 Nfxd4+ 9. Kf1 Nf5 10. Bb5 Be7 *
+
+
+
+[Event "Unhxman vs Stockfish Benchmark"]
+[Site "Local"]
+[Date "2025.11.17"]
+[Round "1"]
+[White "Unhxman"]
+[Black "Stockfish"]
+[Result "*"]
+[StockfishSkill "1"]
+
+1. e4 e6 2. c3 Nf6 3. Nf3 Nc6 4. d4 Nxe4 5. Ng5 d5 6. a4 Nxg5 7. Bc4 Nf3+ 8. Ke2 Nfxd4+ 9. Kf1 Nf5 10. Bb5 Be7 11. Bd3 a6 12. Bb5 Bf6 13. Bd3 d4 14. Qe2 Qd5 15. Be4 Qa5 *
+
+
+
+[Event "Unhxman vs Stockfish Benchmark"]
+[Site "Local"]
+[Date "2025.11.17"]
+[Round "1"]
+[White "Unhxman"]
+[Black "Stockfish"]
+[Result "*"]
+[StockfishSkill "1"]
+
+1. e4 e6 2. c3 Nf6 3. Nf3 Nc6 4. d4 Nxe4 5. Ng5 d5 6. a4 Nxg5 7. Bc4 Nf3+ 8. Ke2 Nfxd4+ 9. Kf1 Nf5 10. Bb5 Be7 11. Bd3 a6 12. Bb5 Bf6 13. Bd3 d4 14. Qe2 Qd5 15. Be4 Qa5 16. Nd2 e5 17. Bc2 Be6 18. Bb3 Bxb3 19. Qd3 Qd5 20. Nf3 Bc4 *
+
+
+
+[Event "Unhxman vs Stockfish Benchmark"]
+[Site "Local"]
+[Date "2025.11.17"]
+[Round "1"]
+[White "Unhxman"]
+[Black "Stockfish"]
+[Result "0-1"]
+[StockfishSkill "1"]
+
+1. e4 e6 2. c3 Nf6 3. Nf3 Nc6 4. d4 Nxe4 5. Ng5 d5 6. a4 Nxg5 7. Bc4 Nf3+ 8. Ke2 Nfxd4+ 9. Kf1 Nf5 10. Bb5 Be7 11. Bd3 a6 12. Bb5 Bf6 13. Bd3 d4 14. Qe2 Qd5 15. Be4 Qa5 16. Nd2 e5 17. Bc2 Be6 18. Bb3 Bxb3 19. Qd3 Qd5 20. Nf3 Bc4 21. cxd4 Nfxd4 22. Ne1 Bxd3+ 23. Nxd3 Qb3 24. Ke1 Qxd3 25. Ra2 Nc2# 0-1
+
+
+
+[Event "Unhxman vs Stockfish Benchmark"]
+[Site "Local"]
+[Date "2025.11.17"]
+[Round "1"]
+[White "Unhxman"]
+[Black "Stockfish"]
+[Result "0-1"]
+[StockfishSkill "1"]
+
+1. e4 e6 2. c3 Nf6 3. Nf3 Nc6 4. d4 Nxe4 5. Ng5 d5 6. a4 Nxg5 7. Bc4 Nf3+ 8. Ke2 Nfxd4+ 9. Kf1 Nf5 10. Bb5 Be7 11. Bd3 a6 12. Bb5 Bf6 13. Bd3 d4 14. Qe2 Qd5 15. Be4 Qa5 16. Nd2 e5 17. Bc2 Be6 18. Bb3 Bxb3 19. Qd3 Qd5 20. Nf3 Bc4 21. cxd4 Nfxd4 22. Ne1 Bxd3+ 23. Nxd3 Qb3 24. Ke1 Qxd3 25. Ra2 Nc2# 0-1
+
+
+
+[Event "Unhxman vs Stockfish Benchmark"]
+[Site "Local"]
+[Date "2025.11.17"]
+[Round "1"]
+[White "Unhxman"]
+[Black "Stockfish"]
+[Result "*"]
+[StockfishSkill "0"]
+
+1. e4 e6 2. c3 d5 3. exd5 exd5 4. a4 Nc6 5. Ra3 Bxa3 *
+
+
+
+[Event "Unhxman vs Stockfish Benchmark"]
+[Site "Local"]
+[Date "2025.11.17"]
+[Round "1"]
+[White "Unhxman"]
+[Black "Stockfish"]
+[Result "*"]
+[StockfishSkill "0"]
+
+1. e4 e6 2. c3 d5 3. exd5 exd5 4. a4 Nc6 5. Ra3 Bxa3 6. Nh3 Be7 7. Rg1 Bf5 8. Rh1 Bxh3 9. Be2 Be6 10. Bf3 Nf6 *
+
+
+
+[Event "Unhxman vs Stockfish Benchmark"]
+[Site "Local"]
+[Date "2025.11.17"]
+[Round "1"]
+[White "Unhxman"]
+[Black "Stockfish"]
+[Result "*"]
+[StockfishSkill "0"]
+
+1. e4 e6 2. c3 d5 3. exd5 exd5 4. a4 Nc6 5. Ra3 Bxa3 6. Nh3 Be7 7. Rg1 Bf5 8. Rh1 Bxh3 9. Be2 Be6 10. Bf3 Nf6 11. Bg4 a6 12. Bh3 O-O 13. Rg1 Bd7 14. Rh1 Bxh3 15. Kf1 Be6 *
+
+
+
+[Event "Unhxman vs Stockfish Benchmark"]
+[Site "Local"]
+[Date "2025.11.17"]
+[Round "1"]
+[White "Unhxman"]
+[Black "Stockfish"]
+[Result "*"]
+[StockfishSkill "0"]
+
+1. e4 e6 2. c3 d5 3. exd5 exd5 4. a4 Nc6 5. Ra3 Bxa3 6. Nh3 Be7 7. Rg1 Bf5 8. Rh1 Bxh3 9. Be2 Be6 10. Bf3 Nf6 11. Bg4 a6 12. Bh3 O-O 13. Rg1 Bd7 14. Rh1 Bxh3 15. Kf1 Be6 16. Kg1 Bh3 17. Qf3 Re8 18. Qf4 Bg4 19. Qg5 Kh8 20. Qe3 Bd6 *
+
+
+
+[Event "Unhxman vs Stockfish Benchmark"]
+[Site "Local"]
+[Date "2025.11.17"]
+[Round "1"]
+[White "Unhxman"]
+[Black "Stockfish"]
+[Result "*"]
+[StockfishSkill "0"]
+
+1. e4 e6 2. c3 d5 3. exd5 exd5 4. a4 Nc6 5. Ra3 Bxa3 6. Nh3 Be7 7. Rg1 Bf5 8. Rh1 Bxh3 9. Be2 Be6 10. Bf3 Nf6 11. Bg4 a6 12. Bh3 O-O 13. Rg1 Bd7 14. Rh1 Bxh3 15. Kf1 Be6 16. Kg1 Bh3 17. Qf3 Re8 18. Qf4 Bg4 19. Qg5 Kh8 20. Qe3 Bd6 21. Kf1 Nb8 22. Qg5 a5 23. Qh4 Bh5 24. Qg5 Ra6 25. Qg3 Be2+ *
+
+
+
+[Event "Unhxman vs Stockfish Benchmark"]
+[Site "Local"]
+[Date "2025.11.17"]
+[Round "1"]
+[White "Unhxman"]
+[Black "Stockfish"]
+[Result "*"]
+[StockfishSkill "0"]
+
+1. e4 e6 2. c3 d5 3. exd5 exd5 4. a4 Nc6 5. Ra3 Bxa3 6. Nh3 Be7 7. Rg1 Bf5 8. Rh1 Bxh3 9. Be2 Be6 10. Bf3 Nf6 11. Bg4 a6 12. Bh3 O-O 13. Rg1 Bd7 14. Rh1 Bxh3 15. Kf1 Be6 16. Kg1 Bh3 17. Qf3 Re8 18. Qf4 Bg4 19. Qg5 Kh8 20. Qe3 Bd6 21. Kf1 Nb8 22. Qg5 a5 23. Qh4 Bh5 24. Qg5 Ra6 25. Qg3 Be2+ 26. Ke1 Bd3+ 27. Kd1 Bc2+ 28. Kxc2 Rc6 29. Qg5 h6 30. Qf5 Re5 *
+
+
+
+[Event "Unhxman vs Stockfish Benchmark"]
+[Site "Local"]
+[Date "2025.11.17"]
+[Round "1"]
+[White "Unhxman"]
+[Black "Stockfish"]
+[Result "*"]
+[StockfishSkill "0"]
+
+1. e4 e6 2. c3 d5 3. exd5 exd5 4. a4 Nc6 5. Ra3 Bxa3 6. Nh3 Be7 7. Rg1 Bf5 8. Rh1 Bxh3 9. Be2 Be6 10. Bf3 Nf6 11. Bg4 a6 12. Bh3 O-O 13. Rg1 Bd7 14. Rh1 Bxh3 15. Kf1 Be6 16. Kg1 Bh3 17. Qf3 Re8 18. Qf4 Bg4 19. Qg5 Kh8 20. Qe3 Bd6 21. Kf1 Nb8 22. Qg5 a5 23. Qh4 Bh5 24. Qg5 Ra6 25. Qg3 Be2+ 26. Ke1 Bd3+ 27. Kd1 Bc2+ 28. Kxc2 Rc6 29. Qg5 h6 30. Qf5 Re5 31. Qc8 Qe8 32. Qh3 h5 33. Qh4 Kg8 34. Qf4 Ra6 35. Qh4 Rb6 *
+
+
+
+[Event "Unhxman vs Stockfish Benchmark"]
+[Site "Local"]
+[Date "2025.11.17"]
+[Round "1"]
+[White "Unhxman"]
+[Black "Stockfish"]
+[Result "*"]
+[StockfishSkill "0"]
+
+1. e4 e6 2. c3 d5 3. exd5 exd5 4. a4 Nc6 5. Ra3 Bxa3 6. Nh3 Be7 7. Rg1 Bf5 8. Rh1 Bxh3 9. Be2 Be6 10. Bf3 Nf6 11. Bg4 a6 12. Bh3 O-O 13. Rg1 Bd7 14. Rh1 Bxh3 15. Kf1 Be6 16. Kg1 Bh3 17. Qf3 Re8 18. Qf4 Bg4 19. Qg5 Kh8 20. Qe3 Bd6 21. Kf1 Nb8 22. Qg5 a5 23. Qh4 Bh5 24. Qg5 Ra6 25. Qg3 Be2+ 26. Ke1 Bd3+ 27. Kd1 Bc2+ 28. Kxc2 Rc6 29. Qg5 h6 30. Qf5 Re5 31. Qc8 Qe8 32. Qh3 h5 33. Qh4 Kg8 34. Qf4 Ra6 35. Qh4 Rb6 36. c4 Qxa4+ 37. Kd3 Qd7 38. Qf4 Ra6 39. Qe3 dxc4+ 40. Kc3 Nc6 *
+
+
+
+[Event "Unhxman vs Stockfish Benchmark"]
+[Site "Local"]
+[Date "2025.11.17"]
+[Round "1"]
+[White "Unhxman"]
+[Black "Stockfish"]
+[Result "0-1"]
+[StockfishSkill "0"]
+
+1. e4 e6 2. c3 d5 3. exd5 exd5 4. a4 Nc6 5. Ra3 Bxa3 6. Nh3 Be7 7. Rg1 Bf5 8. Rh1 Bxh3 9. Be2 Be6 10. Bf3 Nf6 11. Bg4 a6 12. Bh3 O-O 13. Rg1 Bd7 14. Rh1 Bxh3 15. Kf1 Be6 16. Kg1 Bh3 17. Qf3 Re8 18. Qf4 Bg4 19. Qg5 Kh8 20. Qe3 Bd6 21. Kf1 Nb8 22. Qg5 a5 23. Qh4 Bh5 24. Qg5 Ra6 25. Qg3 Be2+ 26. Ke1 Bd3+ 27. Kd1 Bc2+ 28. Kxc2 Rc6 29. Qg5 h6 30. Qf5 Re5 31. Qc8 Qe8 32. Qh3 h5 33. Qh4 Kg8 34. Qf4 Ra6 35. Qh4 Rb6 36. c4 Qxa4+ 37. Kd3 Qd7 38. Qf4 Ra6 39. Qe3 dxc4+ 40. Kc3 Nc6 41. Qe1 Nb8 42. Kxc4 Qb5+ 43. Kd4 Qd5+ 44. Kc3 Rc6# 0-1
+
+
+
+[Event "700 ELO Player vs Unhxman"]
+[Site "Local"]
+[Date "2025.11.17"]
+[Round "1"]
+[White "700 ELO Human"]
+[Black "Unhxman"]
+[Result "1-0"]
+
+1. e4 c5 2. Nf3 Nc6 3. Bb5 Nh6 4. Bxc6 e5 5. Bxb7 Bxb7 6. Nc3 Be7 7. d3 O-O 8. Nxe5 Qc7 9. Bxh6 Rg8 10. Qf3 Rh8 11. Qxf7# 1-0
+
