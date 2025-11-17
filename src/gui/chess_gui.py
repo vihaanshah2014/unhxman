@@ -354,7 +354,7 @@ class ChessGUI:
             self.thinking = True
             self.status_label.config(text="Thinking...", foreground="blue")
             
-            move = self.engine.get_best_move(depth=12, time_limit=1.0)
+            move = self.engine.get_best_move(depth=13, time_limit=1.5)
             
             if move:
                 from_sq = chess.square_name(move.from_square)
@@ -460,7 +460,7 @@ class ChessGUI:
             self.thinking = True
             self.status_label.config(text="Engine thinking...", foreground="blue")
             
-            move = self.engine.get_best_move(depth=15, time_limit=2.0)
+            move = self.engine.get_best_move(depth=13, time_limit=1.5)
             
             if move:
                 self.root.after(0, lambda: self.make_move(move))

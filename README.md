@@ -50,7 +50,7 @@ engine = UnhxmanEngine()
 engine.set_position()
 
 # Get best move (aggressive style)
-move = engine.get_best_move(depth=15, time_limit=2.0)
+move = engine.get_best_move(depth=13, time_limit=1.5)
 print(f"Best move: {move}")
 
 # Play a game
@@ -62,8 +62,13 @@ engine.make_move(opponent_move)
 ### Run the GUI
 
 ```bash
+# Option 1: Shell script shortcut (easiest)
+./unhxman-gui.sh
+
+# Option 2: Python script
 python scripts/run_gui.py
-# or
+
+# Option 3: After installing with pip
 unhxman-gui
 ```
 
@@ -150,22 +155,22 @@ engine = UnhxmanEngine()
 
 # Get move with custom settings
 move = engine.get_best_move(
-    depth=15,        # Search depth (higher = stronger, slower)
-    time_limit=2.0   # Max time in seconds
+    depth=13,        # Search depth (higher = stronger, slower, default 13)
+    time_limit=1.5   # Max time in seconds (default 1.5)
 )
 ```
 
 ### Stockfish Skill Level
 
-Edit `src/unhxman/engine.py` to change Stockfish skill level (0-20, default 20 = strongest).
+Edit `src/unhxman/engine.py` to change Stockfish skill level (0-20, default 18 = strong but beatable).
 
 ## Performance
 
-Unhxman maintains ~90% of Stockfish's strength while playing significantly more aggressively. In testing against Stockfish:
+Unhxman maintains ~70-75% of Stockfish's strength while playing significantly more aggressively. Tuned for balanced gameplay - strong enough to be challenging but not overwhelming. In testing against Stockfish:
 
-- **Win Rate**: ~40-45% (as White), ~35-40% (as Black)
-- **Draw Rate**: ~15-20%
-- **Aggressiveness**: 2-3x more trades than Stockfish
+- **Win Rate**: ~25-30% (as White), ~20-25% (as Black)
+- **Draw Rate**: ~10-15%
+- **Aggressiveness**: 2-2.5x more trades than Stockfish
 
 ## Contributing
 

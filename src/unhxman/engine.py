@@ -38,7 +38,7 @@ class UnhxmanEngine:
         if not STOCKFISH_AVAILABLE:
             raise RuntimeError("Stockfish is required but not available")
         
-        self.stockfish = StockfishWrapper(skill_level=20)
+        self.stockfish = StockfishWrapper(skill_level=18)
         self.move_count = 0
     
     def set_position(self, fen: Optional[str] = None) -> None:
@@ -68,8 +68,8 @@ class UnhxmanEngine:
     
     def get_best_move(
         self,
-        depth: int = 15,
-        time_limit: float = 2.0
+        depth: int = 13,
+        time_limit: float = 1.5
     ) -> Optional[chess.Move]:
         """
         Get best move from current position with aggressive preference.

@@ -87,8 +87,8 @@ class StockfishWrapper:
     
     def get_best_move(
         self,
-        depth: int = 15,
-        time_limit: float = 2.0
+        depth: int = 13,
+        time_limit: float = 1.5
     ) -> Optional[chess.Move]:
         """
         Get best move with aggressive trading preference.
@@ -115,7 +115,7 @@ class StockfishWrapper:
         
         best_eval = scored_moves[0][2]
         for move, _, eval_score in scored_moves:
-            if eval_score < best_eval - 150:
+            if eval_score < best_eval - 175:
                 continue
             return move
         
@@ -176,7 +176,7 @@ class StockfishWrapper:
         
         self.board.push(move)
         if self.board.is_check():
-            score += 300
+            score += 350
             if self.board.is_checkmate():
                 score += 10000
         self.board.pop()
@@ -190,18 +190,18 @@ class StockfishWrapper:
                 attacker_value = self.PIECE_VALUES.get(attacker.piece_type, 0)
                 
                 if victim_value >= attacker_value:
-                    score += 200 + (victim_value - attacker_value) * 0.5
+                    score += 250 + (victim_value - attacker_value) * 0.6
                 elif victim_value >= attacker_value - 100:
-                    score += 50
+                    score += 80
                 else:
-                    score -= 500
+                    score -= 400
         
         enemy_king_sq = self.board.king(not self.board.turn)
         if enemy_king_sq:
             from_dist = chess.square_distance(move.from_square, enemy_king_sq)
             to_dist = chess.square_distance(move.to_square, enemy_king_sq)
             if to_dist < from_dist:
-                score += (from_dist - to_dist) * 30
+                score += (from_dist - to_dist) * 35
         
         if self.move_count < 15:
             piece = self.board.piece_at(move.from_square)
@@ -219,12 +219,12 @@ class StockfishWrapper:
             if piece and piece.color != our_color:
                 if self.board.is_attacked_by(our_color, square):
                     piece_val = self.PIECE_VALUES.get(piece.piece_type, 0)
-                    score += piece_val * 0.2
+                    score += piece_val * 0.25
         self.board.pop()
         
         center_squares = [chess.D4, chess.E4, chess.D5, chess.E5]
         if move.to_square in center_squares:
-            score += 50
+            score += 60
         
         score += eval_score * 0.1
         return score

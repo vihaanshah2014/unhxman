@@ -24,8 +24,8 @@ setup(
     },
     entry_points={
         "console_scripts": [
-            "unhxman-gui=scripts.run_gui:main",
-            "unhxman-uci=scripts.run_uci:main",
+            "unhxman-gui=gui.chess_gui:main",
+            "unhxman-uci=unhxman.uci:main",
         ],
     },
 )
